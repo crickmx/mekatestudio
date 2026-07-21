@@ -1,9 +1,8 @@
 /** Reserved platform hosts that must never be matched as custom domains. */
 const PLATFORM_HOSTS = new Set([
   'localhost',
-  'aios.dev',
-  'aiwebsiteos.com',
-  'www.aiwebsiteos.com',
+  'studio.mekate.mx',
+  'www.studio.mekate.mx',
   'vercel.app',
   'netlify.app',
 ]);

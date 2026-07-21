@@ -1,3 +1,3 @@
 # mekatestudio
 
-[![Open in Bolt](https://bolt.new/static/open-in-bolt.svg)](https://bolt.new/~/sb1-9ltmwmfz)
+Plataforma de generación y publicación de sitios web con IA (Next.js + Supabase + OpenAI). Desplegado en Plesk bajo `studio.mekate.mx`.
