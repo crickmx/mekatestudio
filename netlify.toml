@@ -1,9 +1,0 @@
-[build]
-command = "npx next build"
-publish = ".next"
-
-[functions]
-  timeout = 260
-
-[[plugins]]
-package = "@netlify/plugin-nextjs"

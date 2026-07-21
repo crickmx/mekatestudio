@@ -13,7 +13,7 @@ const BYPASS_PREFIXES = [
   '/domain-site/',
 ];
 
-const PLATFORM_SUFFIXES = ['.vercel.app', '.netlify.app', '.bolt.host'];
+const PLATFORM_SUFFIXES = ['.vercel.app', '.netlify.app'];
 
 function isPlatformHost(host: string): boolean {
   if (!host || host === 'localhost') return true;
